@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ThinkPad\\source\\repos\\SimulasiAPI2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBA8BEBC-5BA2-4E68-BDE7-07A5C811CDDB}|SimulasiAPI2.vcxproj|C:\\Users\\ThinkPad\\source\\repos\\SimulasiAPI2\\SimulasiAPI2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CBA8BEBC-5BA2-4E68-BDE7-07A5C811CDDB}|SimulasiAPI2.vcxproj|solutionrelative:SimulasiAPI2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimulasiAPI2.cpp",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\source\\repos\\SimulasiAPI2\\SimulasiAPI2.cpp",
+              "RelativeDocumentMoniker": "SimulasiAPI2.cpp",
+              "ToolTip": "C:\\Users\\ThinkPad\\source\\repos\\SimulasiAPI2\\SimulasiAPI2.cpp",
+              "RelativeToolTip": "SimulasiAPI2.cpp",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAuwIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-16T13:59:13.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
